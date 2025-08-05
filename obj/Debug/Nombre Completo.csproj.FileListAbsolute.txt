@@ -1,0 +1,11 @@
+C:\Users\Usuario\source\repos\Nombre Completo\bin\Debug\Nombre Completo.exe.config
+C:\Users\Usuario\source\repos\Nombre Completo\bin\Debug\Nombre Completo.exe
+C:\Users\Usuario\source\repos\Nombre Completo\bin\Debug\Nombre Completo.pdb
+C:\Users\Usuario\source\repos\Nombre Completo\obj\Debug\Nombre Completo.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\Nombre Completo\obj\Debug\Nombre_Completo.Form1.resources
+C:\Users\Usuario\source\repos\Nombre Completo\obj\Debug\Nombre_Completo.Properties.Resources.resources
+C:\Users\Usuario\source\repos\Nombre Completo\obj\Debug\Nombre Completo.csproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\Nombre Completo\obj\Debug\Nombre Completo.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Nombre Completo\obj\Debug\Nombre Completo.exe
+C:\Users\Usuario\source\repos\Nombre Completo\obj\Debug\Nombre Completo.pdb
+C:\Users\Usuario\source\repos\Nombre Completo\obj\Debug\Nombre Completo.exe.config
